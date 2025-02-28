@@ -6,6 +6,6 @@
 
 ****bold text****
 
-__italic text__
+__italic text
 
 Welcome to the test wiki!
