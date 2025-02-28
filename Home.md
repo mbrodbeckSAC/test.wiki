@@ -4,6 +4,6 @@
 
 ### Heading 3
 
-****bold
+**** bold
 
 Welcome to the test wiki!
