@@ -1,3 +1,4 @@
+
 # Heading 1
 
 ## Heading 2
@@ -6,7 +7,8 @@
 
 ****bold text****
 
-|col1|col2|
+
+|lion|tiger|bear|
+|---|---|---|
 
 
-Welcome to the test wiki!
