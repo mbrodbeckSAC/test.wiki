@@ -6,6 +6,7 @@
 
 ****bold text****
 
-__italic text
+|col1|col2|
+
 
 Welcome to the test wiki!
